@@ -104,6 +104,12 @@ public class Producto {
 
     @Override
     public String toString() {
-        return String.format("Clave del producto: %s%nDescripcion: %s%nFecha de caducidad: %s%nNum. de Lote: %d%nPrecio de Venta: %.2f", getClaveProducto(), getNombreProducto(), getFechaCaducidad(), getNumeroLote(), getPrecioVenta());
+        return String.format("%s: %s%n%s: %s%n%s: %s%n%s: %d%n%s: %.2f",
+                "Clave del producto", claveProducto,
+                "Descripción", nombreProducto,
+                "Fecha de caducidad", fechaCaducidad,
+                "Número de lote", numeroLote,
+                "Precio de venta", precioVenta);
     }
+
 }
