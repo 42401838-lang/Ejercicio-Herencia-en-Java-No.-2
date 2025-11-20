@@ -6,7 +6,7 @@ package testproducto;
 
 /**
  *
- * @author HP
+ * Juana Alexandra Contreras Mendez 19/11/2025
  */
 // Declaramos que ProductoFresco es una subclase de Producto
 public class ProductoFresco extends Producto {
@@ -50,9 +50,9 @@ public class ProductoFresco extends Producto {
         return String.format(
                 "%s: %s%n%s: %s%n%s: %s%n%s: %d%n%s: %.2f%n%s: %s%n%s: %s",
                 "Clave del producto", getClaveProducto(),
-                "Descripción", getNombreProducto(),
+                "Descripcion", getNombreProducto(),
                 "Fecha de caducidad", getFechaCaducidad(),
-                "Número de lote", getNumeroLote(),
+                "Numero de lote", getNumeroLote(),
                 "Precio de venta", getPrecioVenta(),
                 "Fecha de envasado", fechaEnvasado,
                 "Lugar de origen", lugarOrigen);

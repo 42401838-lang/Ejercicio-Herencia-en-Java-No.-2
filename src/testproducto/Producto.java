@@ -6,7 +6,7 @@ package testproducto;
 
 /**
  *
- * @author HP
+ * Juana Alexandra Contreras Mendez 19/11/2025
  */
 public class Producto {
 
@@ -106,9 +106,9 @@ public class Producto {
     public String toString() {
         return String.format("%s: %s%n%s: %s%n%s: %s%n%s: %d%n%s: %.2f",
                 "Clave del producto", claveProducto,
-                "Descripción", nombreProducto,
+                "Descripcion", nombreProducto,
                 "Fecha de caducidad", fechaCaducidad,
-                "Número de lote", numeroLote,
+                "Numero de lote", numeroLote,
                 "Precio de venta", precioVenta);
     }
 
