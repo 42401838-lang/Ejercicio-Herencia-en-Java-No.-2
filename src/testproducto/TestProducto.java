@@ -29,5 +29,10 @@ public class TestProducto {
         // Imprimiendo los datos del producto congelado
         System.out.println("\nDatos del producto congelado:\n" + productoCongelado.toString());
 
+        // Prueba de ProductoRefrigerado
+        ProductoRefrigerado productoRefrigerado = new ProductoRefrigerado("3847382", "Yogurt", "15/12/2025", 2, 45.50, "ORG-123");
+        // Imprimiendo los datos del producto Refrigerado
+        System.out.println("\nDatos del producto refrigerado:\n" + productoRefrigerado.toString());
+
     }
 }
